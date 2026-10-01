@@ -1,107 +1,77 @@
-# 👋 Olá, eu sou o Alex
+# Alex Alves
 
-🎓 Estudante de Inteligência Artificial (UNINOVE)  
-⚙️ Analista de Automação com n8n  
-📊 Explorando Data Science e Machine Learning  
+### Analista de Dados | Engenharia de Dados | SQL | Python | Microsoft Fabric | dbt
 
----
+Atuo com integração de sistemas, pipelines ETL/ELT, modelagem dimensional e BI, conectando dados da operação a informações úteis para a gestão. Meu foco profissional é Engenharia de Dados, com aprofundamento em Databricks, Apache Airflow e arquiteturas de dados em nuvem.
 
-## 🚀 O que estou construindo
-- Portfólio de **Data Science Junior Projects**
-- Automações com **n8n + IA**
-- Projetos de aprendizado em **Python, SQL e ML**
+[LinkedIn](https://www.linkedin.com/in/alex-alves-b1649028/) · [Projetos públicos](https://github.com/AlexAlvesInacio?tab=repositories)
 
----
----
+## Sobre mim
 
-## ⚡ Tecnologias e Ferramentas
+Sou Analista de Dados e Automação na **Alumitre Esquadrias** e estudante de **Inteligência Artificial na UNINOVE**. Sou responsável pela área de TI e dados de um grupo de seis empresas do setor de esquadrias e alumínio.
 
-<!-- Base DS -->
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C78A8?style=for-the-badge)
+Participo da estruturação do ambiente de dados desde a qualidade das informações no ERP até a integração de sistemas, transformação de dados, criação de modelos analíticos e dashboards. Trabalho próximo à diretoria, aos gestores e à operação para entender regras de negócio e definir indicadores.
 
-<!-- Machine Learning -->
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-000000?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-00C853?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-2C3E50?style=for-the-badge)
+Minha trajetória em infraestrutura, suporte e sistemas corporativos contribui para a operação dos ambientes que sustentam essas soluções. Uso SQL, Python, SQL Server, PostgreSQL, dbt, Microsoft Fabric, Power BI e n8n, com Git, Docker e Linux no ambiente de trabalho.
 
-<!-- LLMs / NLP -->
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFCC4D?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+## Atuação em dados
 
-<!-- MLOps / Deploy -->
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- **Integração e pipelines:** estruturação de fluxos entre ERP Faktory, SQL Server, PostgreSQL, dbt, Power BI e monday.com, com apoio de Python e n8n.
+- **Modelagem analítica:** organização dos dados em camadas, tabelas fato, dimensões e marts para consumo operacional e gerencial.
+- **Microsoft Fabric:** estruturação de dados em camadas Bronze, Silver e Gold para consumo analítico.
+- **BI corporativo:** dashboards, medidas DAX e indicadores para financeiro, compras, RH, estoque, comercial, PCP/fábrica, expedição e instalação.
+- **Infraestrutura e automação:** configuração de serviços em VPS Linux com Docker, Docker Compose, Nginx, SSL, backups e monitoramento.
 
-<!-- Notebooks -->
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+## Tecnologias e ferramentas
 
-## 📝 Trilha de Conhecimentos
+| Área | Tecnologias e práticas da minha rotina |
+| --- | --- |
+| Consultas e programação | SQL, Python, SQLAlchemy, pyodbc e Jupyter Notebook |
+| Bancos de dados | SQL Server e PostgreSQL |
+| Transformação e modelagem | dbt, ETL/ELT, modelagem dimensional, tabelas fato e dimensão e marts analíticos |
+| Plataforma de dados | Microsoft Fabric e organização em camadas Bronze, Silver e Gold |
+| Business Intelligence | Power BI, Power Query, DAX, Power BI Service e KPIs |
+| Integração e automação | n8n, monday.com e integração com ERP Faktory |
+| Ambiente de trabalho | Git, Docker, Docker Compose, Linux via WSL, VPS e VS Code |
 
-### 👶 Júnior
-- ✅ Python básico (listas, dicionários, funções, classes simples)  
-- ✅ Pandas e NumPy (manipulação e análise de dados)  
-- ✅ Visualização de dados (Matplotlib, Seaborn)  
-- ✅ Estatística descritiva (média, mediana, moda, desvio padrão, correlação)  
-- ✅ Probabilidade básica (eventos, distribuições, teorema de Bayes)  
-- ✅ SQL básico (SELECT, WHERE, JOIN, GROUP BY)  
-- 🚀 Regressão linear e logística (scikit-learn)  
-- 🚀 Árvores de decisão simples  
-- 🚀 Conceito de overfitting e validação simples (train/test split)  
+## Estudos e aprofundamento
 
----
+Estou ampliando minha base em Engenharia de Dados por meio de cursos e exercícios práticos:
 
-### 🧑‍💻 Intermediário
-- SQL avançado (CTEs, Window Functions, otimização)  
-- Engenharia de dados com Python (ETL, automações)  
-- Clustering (K-means, DBSCAN, PCA)  
-- Modelos ensemble (Random Forest, XGBoost, LightGBM)  
-- Validação avançada (cross-validation, GridSearch, métricas)  
-- Feature engineering (scaling, encoding, seleção de variáveis)  
-- Séries temporais (ARIMA, Prophet, LSTM básico)  
-- Big Data (PySpark, Hadoop básico)  
-- Visualização avançada (Plotly, Dash, Streamlit)  
-- Estatística inferencial (testes de hipótese, ANOVA, qui-quadrado)  
-- Dashboards (PowerBI, Tableau, Streamlit)  
+- **Databricks:** estudos com SQL, Python e Apache Spark.
+- **Apache Airflow:** aprofundamento em orquestração de pipelines.
+- **Microsoft Fabric e dbt:** evolução da modelagem em camadas e da organização de bases analíticas.
+- **Data Warehouse e nuvem:** aprofundamento em arquitetura, armazenamento e processamento de dados.
 
----
+Databricks e Airflow fazem parte da minha evolução técnica; a experiência profissional descrita acima e os projetos públicos abaixo indicam o que já desenvolvi e documentei.
 
-### 🧠 Expert
-- Pipelines completos de ML (ETL ao deploy)  
-- MLOps (MLflow, Kubeflow, monitoramento de modelos, CI/CD)  
-- Monitoramento de drift e recalibragem  
-- Modelos avançados de séries temporais e forecasting  
-- Explainability (SHAP, LIME)  
-- Arquitetura de dados na nuvem (AWS, GCP, Azure)  
-- Deploy de modelos (FastAPI, Flask, Docker, Kubernetes)  
-- Modelos prescritivos (otimização matemática, simulações)  
-- Segmentação avançada de clientes e análise comportamental  
-- Modelos antifraude e detecção de anomalias  
-- Compliance e LGPD em dados sensíveis  
-- Liderança técnica (mentoria, boas práticas)  
-- Estratégia de negócio com base em dados  
+## Projetos públicos selecionados
 
----
+Estes repositórios demonstram fundamentos de SQL, integração, modelagem e consumo de dados que apoiam minha evolução em Engenharia de Dados.
 
-## 📫 Como me encontrar
-- [LinkedIn](https://www.linkedin.com/in/alex-alves-inacio/)  
-- [GitHub](https://github.com/AlexAlvesInacio)  
+| Projeto | O que está documentado | Stack |
+| --- | --- | --- |
+| [SQL e Python com AdventureWorks](https://github.com/AlexAlvesInacio/dashboard-vendas-sql-python-matplotlib) | Conexão ao SQL Server, joins entre fatos e dimensões, construção de dataset analítico e KPIs em notebook | SQL Server, Python, Pandas, pyodbc e Matplotlib |
+| [SQL e análise de vendas](https://github.com/AlexAlvesInacio/sql-excel-sales-analysis-adventure-works) | Consulta, extração, criação de view, validação de dados e análise de vendas | SQL Server e Excel |
+| [Modelagem e dashboard comercial](https://github.com/AlexAlvesInacio/dashboard-comercial-powerbi) | Modelo dimensional e indicadores de vendas, clientes e margem | Power BI, DAX e Star Schema |
+| [Integração e automação com n8n](https://github.com/AlexAlvesInacio/n8n-whatsapp-automation-stack) | Integração de sistemas, persistência de dados, automação de processos e infraestrutura em VPS | n8n, PostgreSQL, Redis, Docker, Chatwoot e Evolution API |
 
----
+## Projetos profissionais
 
-⭐ Se curtir algum projeto, não esqueça de deixar uma estrela!
+No LinkedIn, apresento o contexto e o escopo das iniciativas em que atuo:
+
+- **Pipeline de dados corporativo:** SQL Server do ERP Faktory, PostgreSQL, Python, n8n e dbt, com organização em marts analíticos.
+- **Rastreabilidade de esquadrias:** acompanhamento do processo da fábrica à instalação, integrando dados do ERP, monday.com e indicadores no Power BI.
+- **Power BI corporativo:** indicadores e KPIs por departamento, consumindo bases analíticas estruturadas.
+
+[Conheça minha experiência e meus projetos no LinkedIn](https://www.linkedin.com/in/alex-alves-b1649028/).
+
+## Formação
+
+- **Tecnologia em Inteligência Artificial**, UNINOVE: em andamento, com previsão de conclusão em 2027.
+- **Tecnologia em Redes de Computadores**, UNINOVE: 2007 a 2009.
+- Cursos em destaque no LinkedIn: **Microsoft Fabric - A Formação Completa 2026** e **DBT Core Completo - Modelagem e automação de dados**.
+
+## Outros estudos
+
+Também mantenho projetos de Inteligência Artificial e Machine Learning ligados à minha formação, como [classificação de imagens com VGG16](https://github.com/AlexAlvesInacio/transfer-learning-vgg16) e [recomendação de imagens por similaridade](https://github.com/AlexAlvesInacio/recomendador-imagens-similaridade).
