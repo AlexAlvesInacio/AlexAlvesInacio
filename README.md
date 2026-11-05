@@ -38,7 +38,7 @@ Minha trajetória em infraestrutura, suporte e sistemas corporativos contribui p
 
 Estou ampliando minha base em Engenharia de Dados por meio de cursos e exercícios práticos:
 
-- **Databricks:** estudos com SQL, Python e Apache Spark.
+- **Databricks:** curso Databricks Developer - Spark, SQL e Python para Análise de Dados concluído; atualmente desenvolvendo prática com Azure Databricks e PySpark.
 - **Apache Airflow:** aprofundamento em orquestração de pipelines.
 - **Microsoft Fabric e dbt:** evolução da modelagem em camadas e da organização de bases analíticas.
 - **Data Warehouse e nuvem:** aprofundamento em arquitetura, armazenamento e processamento de dados.
@@ -75,3 +75,7 @@ No LinkedIn, apresento o contexto e o escopo das iniciativas em que atuo:
 ## Outros estudos
 
 Também mantenho projetos de Inteligência Artificial e Machine Learning ligados à minha formação, como [classificação de imagens com VGG16](https://github.com/AlexAlvesInacio/transfer-learning-vgg16) e [recomendação de imagens por similaridade](https://github.com/AlexAlvesInacio/recomendador-imagens-similaridade).
+
+## English overview
+
+I am a Data Analyst at Alumitre Esquadrias in Brazil, focused on growing in Data Engineering. My practical work covers ERP data integration, SQL, Python, dbt, Microsoft Fabric and Power BI. I recently completed Databricks training and am currently learning Azure Databricks and PySpark. The repositories above document my public portfolio projects.
