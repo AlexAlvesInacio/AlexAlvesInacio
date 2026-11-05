@@ -18,7 +18,7 @@ Minha trajetória em infraestrutura, suporte e sistemas corporativos contribui p
 
 - **Integração e pipelines:** estruturação de fluxos entre ERP Faktory, SQL Server, PostgreSQL, dbt, Power BI e monday.com, com apoio de Python e n8n.
 - **Modelagem analítica:** organização dos dados em camadas, tabelas fato, dimensões e marts para consumo operacional e gerencial.
-- **Microsoft Fabric:** estruturação de dados em camadas Bronze, Silver e Gold para consumo analítico.
+- **Microsoft Fabric:** migração de dados do ERP Faktory em andamento, com estruturação de Lakehouse, Warehouses e trabalho de cópia para evolução do ambiente analítico.
 - **BI corporativo:** dashboards, medidas DAX e indicadores para financeiro, compras, RH, estoque, comercial, PCP/fábrica, expedição e instalação.
 - **Infraestrutura e automação:** configuração de serviços em VPS Linux com Docker, Docker Compose, Nginx, SSL, backups e monitoramento.
 
@@ -62,7 +62,7 @@ No LinkedIn, apresento o contexto e o escopo das iniciativas em que atuo:
 
 - **Pipeline de dados corporativo:** SQL Server do ERP Faktory, PostgreSQL, Python, n8n e dbt, com organização em marts analíticos.
 - **Rastreabilidade de esquadrias:** acompanhamento do processo da fábrica à instalação, integrando dados do ERP, monday.com e indicadores no Power BI.
-- **Power BI corporativo:** indicadores e KPIs por departamento, consumindo bases analíticas estruturadas.
+- **Power BI corporativo:** indicadores e KPIs por departamento, consumindo bases analíticas estruturadas. O BI financeiro tem escopo de 19 visões em 6 frentes: contas a receber, contas a pagar, resultado, compras, caixa e bancos e tributos.
 
 [Conheça minha experiência e meus projetos no LinkedIn](https://www.linkedin.com/in/alex-alves-b1649028/).
 
