@@ -1,6 +1,6 @@
 # Alex Alves
 
-### Analista de Dados | Engenharia de Dados | SQL | Python | Microsoft Fabric | dbt
+### Analista de Dados | Engenharia de Dados | SQL | Python | Azure | Power BI | Microsoft Fabric | Databricks | Azure Data Factory | Pipelines ETL/ELT
 
 Atuo com integração de sistemas, pipelines ETL/ELT, modelagem dimensional e BI, conectando dados da operação a informações úteis para a gestão. Meu foco profissional é Engenharia de Dados, com aprofundamento em Databricks, Apache Airflow e arquiteturas de dados em nuvem.
 
