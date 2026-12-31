@@ -1,6 +1,6 @@
 # Alex Alves Inácio
 
-### Analista de Dados e Automação | Engenharia de Dados | SQL | Python | dbt | Microsoft Fabric | Power BI | AWS | Azure | Databricks | Pipelines ETL/ELT
+### Engenharia de Dados | AWS | Databricks | Python | SQL | PySpark | Terraform | ETL/ELT | Data Lakehouse
 
 Atuo com integração de sistemas, pipelines ETL/ELT, modelagem dimensional e BI, conectando dados da operação a informações úteis para a gestão. Meu foco profissional é Engenharia de Dados, com experiência corporativa em SQL Server, PostgreSQL, Python, dbt, Microsoft Fabric e AWS, e laboratórios validados em Azure Data Factory, Databricks, PySpark e Delta Lake.
 
@@ -81,6 +81,7 @@ No LinkedIn, apresento o contexto e o escopo das iniciativas em que atuo:
 - **Azure Data Factory:** curso concluído e aplicado nos laboratórios de ingestão incremental.
 - **Microsoft Fabric e dbt:** cursos Microsoft Fabric - A Formação Completa 2026 e DBT Core Completo - Modelagem e automação de dados concluídos, com uso na rotina profissional.
 - **Apache Airflow:** curso concluído, com aprofundamento em orquestração de pipelines.
+- **Terraform:** curso Infraestrutura como Código com Terraform, AWS, Azure e Databricks (Data Science Academy) em andamento.
 - **Data Warehouse e nuvem:** aprofundamento em arquitetura, armazenamento e processamento de dados.
 
 ## Outros estudos
