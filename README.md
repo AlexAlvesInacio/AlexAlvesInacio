@@ -35,7 +35,7 @@ Minha trajetória em infraestrutura, suporte e sistemas corporativos contribui p
 | Business Intelligence | Power BI, Power Query, DAX, Power BI Service e KPIs |
 | Integração e automação | n8n, monday.com e integração com ERP Faktory |
 | Ambiente de trabalho | Git, Docker, Docker Compose, Linux via WSL, VPS e VS Code |
-| Laboratórios de portfólio | Azure Data Factory, Azure SQL, Databricks, PySpark, Delta Lake, Kinesis, EventBridge, SNS e GitHub Actions (CI/CD) |
+| Laboratórios de portfólio | Azure Data Factory, Azure SQL, Databricks, PySpark, Delta Lake, Kinesis, EventBridge, SNS, Terraform e GitHub Actions (CI/CD) |
 
 ## Laboratórios de Engenharia de Dados
 
@@ -45,7 +45,7 @@ Projetos de portfólio, desenvolvidos e validados em ambiente de laboratório. N
 | --- | --- | --- |
 | [AdventureWorks Lakehouse](https://github.com/AlexAlvesInacio/adventureworks-lakehouse) | Pipeline de SQL Server local para Azure Data Factory, Azure SQL e Databricks; ingestão incremental de 71 tabelas orientada por metadados, com watermark e upsert; arquitetura Medalhão e modelo estrela financeiro; validação automática de 121.317 linhas na fato e reconciliação de totais; CI/CD com bundles dev/prod | Azure Data Factory, Azure SQL, Databricks, PySpark, Delta Lake e GitHub Actions |
 | [Pipeline de clima na AWS](https://github.com/AlexAlvesInacio/pipeline-clima-aws) | Ingestão da API Tomorrow.io a cada cinco minutos, streaming, alertas, ETL com PySpark, Parquet particionado na camada Gold e consultas validadas | EventBridge, Lambda (Python), Kinesis, SNS, S3, Glue e Athena |
-| [Laboratório AWS de risco de recebíveis](https://github.com/AlexAlvesInacio/aws-ml-risco-recebiveis) | API Flask implantada em EC2 com S3 e Docker; modelos de machine learning validados em 20 mil registros sintéticos (ROC AUC 0,758), que não representam dados reais de clientes | Python, Flask, EC2, S3 e Docker |
+| [Laboratório AWS e Terraform de risco de recebíveis](https://github.com/AlexAlvesInacio/aws-ml-risco-recebiveis) | API Flask implantada em EC2 com S3 e Docker, com toda a infraestrutura criada por código com Terraform; modelos de machine learning validados em 20 mil registros sintéticos (ROC AUC 0,758), que não representam dados reais de clientes | Terraform, Python, Flask, EC2, S3 e Docker |
 | [Ingestão incremental com Azure Data Factory](https://github.com/AlexAlvesInacio/adventureworks-adf-ingestion) | Ingestão incremental de SQL Server local para Azure SQL, com upsert e controle de carga | Azure Data Factory, SQL Server e Azure SQL |
 
 ## Projetos de SQL, BI e integração
@@ -81,7 +81,7 @@ No LinkedIn, apresento o contexto e o escopo das iniciativas em que atuo:
 - **Azure Data Factory:** curso concluído e aplicado nos laboratórios de ingestão incremental.
 - **Microsoft Fabric e dbt:** cursos Microsoft Fabric - A Formação Completa 2026 e DBT Core Completo - Modelagem e automação de dados concluídos, com uso na rotina profissional.
 - **Apache Airflow:** curso concluído, com aprofundamento em orquestração de pipelines.
-- **Terraform:** curso Infraestrutura como Código com Terraform, AWS, Azure e Databricks (Data Science Academy) em andamento.
+- **Terraform:** curso Infraestrutura como Código com Terraform, AWS, Azure e Databricks (Data Science Academy) em andamento, com aplicação no laboratório de risco de recebíveis.
 - **Data Warehouse e nuvem:** aprofundamento em arquitetura, armazenamento e processamento de dados.
 
 ## Outros estudos
